@@ -1,0 +1,11 @@
+{
+  "name": "easyjobs",
+  "displayName": "easy.jobs",
+  "version": "1.0.0",
+  "description": "Manage jobs, candidates, assessments and hiring pipelines in easy.jobs.",
+  "author": { "name": "easy.jobs", "url": "https://easy.jobs" },
+  "homepage": "https://easy.jobs",
+  "privacyPolicyUrl": "https://easy.jobs/privacy/",
+  "license": "MIT",
+  "keywords": ["recruiting", "hiring", "ats", "jobs"]
+}

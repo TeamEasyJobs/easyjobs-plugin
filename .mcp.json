@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easyjobs": {
+      "type": "http",
+      "url": "https://mcp.easy.jobs/mcp"
+    }
+  }
+}
